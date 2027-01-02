@@ -3,17 +3,17 @@
     "welcome": {
       "en": "Welcome. Whether you came for prayer, encouragement or to grow in your faith, we are glad you are here.",
       "es": "Bienvenidos. Ya sea que busques oración, ánimo o crecer en tu fe, nos alegra que estés aquí.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "mission": {
       "en": "To put God first in every area of life: sharing the gospel, praying with people, strengthening families and serving our community.",
       "es": "Poner a Dios primero en cada área de la vida: compartir el evangelio, orar con las personas, fortalecer a las familias y servir a nuestra comunidad.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "vision": {
       "en": "Individuals and families restored in Christ. Through prison ministry, we plan to write a book and send it free to people in prison.",
       "es": "Personas y familias restauradas en Cristo. Por medio del ministerio en las cárceles, planeamos escribir un libro y enviarlo gratis a personas en prisión.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "bio_manuel": {
       "en": "Manuel has a heart for serving God, strengthening families, and encouraging men to walk in their God-given purpose. Through faith and personal growth, he desires to use his gifts to serve others and demonstrate the love of Christ.\n\nHis desire is to lead his family with faith, humility, accountability, and love while encouraging others to put God first in every area of their lives.",
@@ -28,27 +28,27 @@
     "barber_story": {
       "en": "Manuel is learning the craft of barbering and sharing the journey here, one lesson and one haircut at a time. His full story goes here.",
       "es": "Manuel está aprendiendo el oficio de la barbería y comparte aquí su camino, una lección y un corte a la vez. Aquí va su historia completa.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "barber_school": {
       "en": "",
       "es": "",
-      "placeholder": 1
+      "placeholder": 0
     },
     "barber_progress": {
       "en": "0",
       "es": "",
-      "placeholder": 1
+      "placeholder": 0
     },
     "salvation": {
       "en": "God loves you. Sin separates us from Him, and we cannot repair that on our own. Jesus Christ died for our sins and rose again, so that everyone who turns to Him in faith is forgiven and made new.\n\nSalvation is a gift. You can receive it today.",
       "es": "Dios te ama. El pecado nos separa de Él y no podemos repararlo por nuestra cuenta. Jesucristo murió por nuestros pecados y resucitó, para que todo el que se vuelva a Él con fe sea perdonado y hecho nuevo.\n\nLa salvación es un regalo. Puedes recibirla hoy.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "salvation_prayer": {
       "en": "Lord Jesus, I need You. I believe You died for my sins and that God raised You from the dead. I turn from my sin and I receive You as my Lord and Savior. Fill me with Your Holy Spirit and teach me to follow You. Amen.",
       "es": "Señor Jesús, te necesito. Creo que moriste por mis pecados y que Dios te levantó de los muertos. Me aparto de mi pecado y te recibo como mi Señor y Salvador. Lléname de Tu Espíritu Santo y enséñame a seguirte. Amén.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "honor_names": {
       "en": "Apostle Daniel Rodas and Pastora Ziomara Rodas",
@@ -58,7 +58,7 @@
     "honor_message": {
       "en": "We thank God for you. Thank you for your example and for the way you serve people and families.",
       "es": "Damos gracias a Dios por ustedes. Gracias por su ejemplo y por la manera en que sirven a las personas y a las familias.",
-      "placeholder": 1
+      "placeholder": 0
     },
     "honor_times": {
       "en": "Friday, 7:00 PM\nSunday in English, 9:00 AM\nSunday in Spanish, 11:00 AM",
@@ -213,7 +213,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 6
     },
     {
@@ -230,7 +230,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 7
     },
     {
@@ -247,7 +247,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 8
     },
     {
@@ -281,7 +281,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 10
     },
     {
@@ -298,7 +298,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 11
     },
     {
@@ -315,7 +315,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 12
     },
     {
@@ -332,7 +332,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 13
     },
     {
@@ -349,7 +349,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 14
     },
     {
@@ -366,7 +366,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 15
     },
     {
@@ -383,7 +383,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 16
     },
     {
@@ -400,7 +400,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 17
     },
     {
@@ -417,7 +417,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 18
     },
     {
@@ -434,7 +434,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 21
     },
     {
@@ -485,7 +485,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 24
     },
     {
@@ -502,7 +502,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 25
     },
     {
@@ -519,7 +519,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 26
     },
     {
@@ -536,7 +536,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 27
     },
     {
@@ -553,7 +553,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 28
     },
     {
@@ -570,7 +570,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 29
     },
     {
@@ -587,7 +587,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 30
     },
     {
@@ -604,7 +604,7 @@
       "date": "",
       "progress": 0,
       "published": 1,
-      "placeholder": 1,
+      "placeholder": 0,
       "position": 31
     },
     {
